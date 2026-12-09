@@ -36,5 +36,18 @@
     "verification": "https://www.youtube.com/watch?v=hOq5qGj1KIQ",
     "percentToQualify": 66,
     "password": "Free To Copy",
-    "records": []
+   "records": [
+        {
+            "user": "WShock",
+            "link": "https://www.youtube.com/watch?v=8GLfrChGAhs&list=RD8GLfrChGAhs&start_radio=1",
+            "percent": 85,
+            "hz": 285
+        },
+        {
+            "user": "Zoink",
+            "link": "https://www.youtube.com/watch?v=kstDwYDoNkw",
+            "percent": 81,
+            "hz": 360
+        }
+    ]
 }
